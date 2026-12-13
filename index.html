@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080b09">
+<meta name="description" content="Zaid Ghiffari — Independent Security Researcher specializing in web, mobile, WebView, and browser security.">
+<meta property="og:title" content="Zaid Ghiffari | Independent Security Researcher">
+<meta property="og:description" content="I find what others overlook. Web, mobile, and browser security research.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/mr-zheev-emblem.jpeg"><title>Zaid Ghiffari — Independent Security Researcher</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050d24;--panel:#0b1730;--panel2:#111f3d;--line:rgba(255,157,0,.22);--green:#ff8a00;--soft:#ffc45c;--text:#f5f7ff;--muted:#aabbd6;--dim:#7185a8;--mono:"DM Mono",monospace;--sans:"DM Sans",Arial,sans-serif;--display:Manrope,var(--sans)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans)}a{color:inherit}.shell{width:min(1160px,calc(100% - 64px));margin:auto}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:relative;z-index:5}.brand{display:flex;align-items:center;gap:12px;text-decoration:none}.mark{width:36px;height:36px;border:1px solid var(--green);color:var(--green);display:grid;place-items:center;font:500 13px var(--mono)}.brand strong{font:800 13px var(--display);letter-spacing:.09em;display:block}.brand small{display:block;color:var(--muted);font:9px var(--mono);letter-spacing:.12em;margin-top:4px}.links{display:flex;gap:23px}.links a,.mobile a{font-size:12px;color:var(--muted);text-decoration:none}.links a:hover,.mobile a:hover{color:var(--green)}.cta{border:1px solid var(--green);color:var(--green);padding:12px 17px;text-decoration:none;font-size:11px;font-weight:700}.cta:hover{background:var(--green);color:#160900}.menu{display:none;background:none;border:1px solid var(--line);color:var(--text);padding:9px 12px;font-size:18px}.mobile{display:none;padding:16px 0 20px;border-bottom:1px solid var(--line);gap:17px;flex-direction:column}.mobile.open{display:flex}
+.hero{position:relative;padding:112px 0 90px;min-height:570px;display:flex;align-items:center}.hero:before{content:"";position:absolute;right:-100px;top:25px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(255,138,0,.18),rgba(22,139,219,.08) 42%,transparent 70%);pointer-events:none}.gridbg{position:absolute;inset:0;opacity:.22;pointer-events:none;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:64px 64px;mask-image:linear-gradient(to bottom,#000,transparent 95%)}.hero-inner{position:relative;max-width:830px}.status,.eyebrow{font:10px var(--mono);color:var(--soft);letter-spacing:.13em}.dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--green);margin-right:9px;box-shadow:0 0 12px var(--green)}h1{font:800 clamp(48px,8vw,88px)/.98 var(--display);letter-spacing:-.065em;margin:25px 0 0}h1 span{color:var(--green)}.lead{font:600 clamp(16px,2vw,20px)/1.55 var(--display);color:#d8e2da;max-width:680px;margin:27px 0 13px}.body{color:var(--muted);font-size:14px;line-height:1.85;max-width:650px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.button{display:inline-flex;align-items:center;justify-content:center;padding:14px 19px;text-decoration:none;font-size:11px;font-weight:700;letter-spacing:.04em;border:1px solid var(--green);background:var(--green);color:#160900}.button.secondary{background:transparent;color:var(--text);border-color:var(--line)}.button.secondary:hover{border-color:var(--green);color:var(--green)}.meta{display:flex;gap:28px;flex-wrap:wrap;margin-top:38px;color:var(--muted);font:10px var(--mono)}.meta span:before{content:"↗";color:var(--green);margin-right:8px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);background:linear-gradient(110deg,rgba(16,29,20,.9),rgba(10,15,12,.95))}.stat{padding:26px 25px;border-right:1px solid var(--line)}.stat:last-child{border:0}.stat b{display:block;font:700 clamp(25px,3vw,34px) var(--display);color:var(--green);letter-spacing:-.05em}.stat span{display:block;font-size:12px;margin-top:7px}.stat small{display:block;color:var(--dim);font:10px var(--mono);margin-top:5px}
+section.content{padding:100px 0;border-bottom:1px solid var(--line)}.section-title{font:700 clamp(32px,5vw,49px)/1.08 var(--display);letter-spacing:-.055em;margin:12px 0 0}.intro{max-width:720px;margin-bottom:40px}.muted{color:var(--muted);font-size:14px;line-height:1.9}.about{display:grid;grid-template-columns:1fr .9fr;gap:75px}.philosophy{border:1px solid var(--line);background:var(--panel);padding:27px;margin-top:28px}.philosophy small{font:10px var(--mono);color:var(--green);letter-spacing:.14em}.philosophy p{font:600 21px/1.45 var(--display);margin:15px 0 0}.expertise{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.exp,.card,.recognition-item{border:1px solid var(--line);background:var(--panel);padding:24px;transition:.2s}.exp:hover,.card:hover{border-color:rgba(255,157,0,.75);transform:translateY(-3px)}.exp small{font:10px var(--mono);color:var(--green)}.exp h3{font:600 17px var(--display);margin:19px 0 9px}.exp p,.card p{font-size:12px;line-height:1.75;color:var(--muted);margin:0}.research-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.card{min-height:255px;background:linear-gradient(145deg,var(--panel),#0a0e0b)}.card-top{display:flex;justify-content:space-between;gap:10px;color:var(--green);font:10px var(--mono);letter-spacing:.1em}.card h3{font:650 22px/1.25 var(--display);letter-spacing:-.03em;margin:28px 0 13px}.tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:22px}.tag,.pill{border:1px solid var(--line);padding:6px 9px;color:var(--soft);font:9px var(--mono)}.disclosure{margin-top:18px;border-left:2px solid var(--green);padding:13px 17px;background:rgba(255,138,0,.055);font-size:11px;line-height:1.7;color:var(--muted)}.recognition{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.recognition-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.recognition-item{font:12px var(--display)}.recognition-item small{display:block;color:var(--dim);font:9px var(--mono);margin-top:8px}.tools{display:flex;flex-wrap:wrap;gap:9px}.tool{border:1px solid var(--line);padding:12px 15px;background:var(--panel);font:10px var(--mono);color:#c5d2c9}.contact{display:flex;justify-content:space-between;gap:40px;align-items:end}.contact h2{max-width:620px}.contact-links{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}.footer{padding:27px 0;display:flex;justify-content:space-between;gap:20px;color:var(--dim);font:10px var(--mono)}
+@media(max-width:900px){.links{gap:12px}.links a{font-size:11px}.nav>.cta{display:none}.about{gap:35px}.stat{padding:22px 17px}}
+@media(max-width:680px){.shell{width:calc(100% - 38px)}.nav{height:68px}.links{display:none}.menu{display:block}.hero{padding:82px 0 65px;min-height:0}.hero:before{right:-260px;top:0}h1{font-size:clamp(44px,13vw,65px)}.lead{font-size:16px}.body{font-size:13px}.stats{grid-template-columns:repeat(2,1fr)}.stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}.stat{padding:19px 15px}section.content{padding:72px 0}.about,.recognition{grid-template-columns:1fr;gap:35px}.expertise,.research-grid{grid-template-columns:1fr}.card{min-height:0;padding:22px}.card h3{margin-top:21px;font-size:20px}.exp{min-height:0}.contact{display:block}.footer{flex-direction:column}.meta{gap:14px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+
+.hero-art{position:absolute;right:0;top:50%;transform:translateY(-48%);width:min(34vw,390px);aspect-ratio:1;object-fit:contain;opacity:.96;filter:drop-shadow(0 0 28px rgba(255,111,0,.22));border-radius:50%;mix-blend-mode:screen;pointer-events:none}
+.hero-inner{max-width:760px}
+.stat:nth-child(2) b{color:#ffc45c}
+.mark{box-shadow:0 0 18px rgba(255,138,0,.2);font-weight:700}
+.card:nth-child(even) .card-top{color:#42b9ff}
+.tool:hover{border-color:#42b9ff;color:#d8efff}
+@media(max-width:900px){.hero-art{width:290px;right:-35px;opacity:.25}}
+@media(max-width:680px){.hero-art{width:230px;right:-45px;top:32%;opacity:.18}.hero-inner{max-width:100%}}
+
+</style>
+</head>
+<body>
+<div class="shell">
+<header class="nav">
+<a class="brand" href="#home"><span class="mark">ZG</span><span><strong>ZAID GHIFFARI</strong><small>INDEPENDENT SECURITY RESEARCHER · MR.ZHEEV</small></span></a>
+<nav class="links" aria-label="Main navigation"><a href="#about">About</a><a href="#achievements">Achievements</a><a href="#expertise">Expertise</a><a href="#research">Research</a><a href="#recognition">Recognition</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a></nav>
+<a class="cta" href="#contact">GET IN TOUCH ↗</a><button class="menu" id="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+</header>
+<nav class="mobile" id="mobile" aria-label="Mobile navigation"><a href="#about">About</a><a href="#achievements">Achievements</a><a href="#expertise">Expertise</a><a href="#research">Research</a><a href="#recognition">Recognition</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a></nav>
+<main>
+<section class="hero" id="home"><div class="gridbg"></div><img class="hero-art" src="assets/mr-zheev-emblem.jpeg" alt="MR.ZHEEV cybersecurity research emblem"><div class="hero-inner">
+<div class="status"><span class="dot"></span>INDEPENDENT RESEARCH / MR.ZHEEV / EST. 2020</div>
+<h1>I FIND WHAT<br><span>OTHERS OVERLOOK.</span></h1>
+<p class="lead">Independent Security Researcher focused on Web, Mobile, and Browser Security.</p>
+<p class="body">I investigate complex application behavior, challenge security assumptions, and identify vulnerabilities across web platforms, mobile applications, and embedded browser environments.</p>
+<div class="actions"><a class="button" href="#research">EXPLORE RESEARCH ↗</a><a class="button secondary" href="#about">ABOUT ME</a></div>
+<div class="meta"><span>Based in Indonesia</span><span>Independent researcher</span><span>Responsible disclosure</span></div>
+</div></section>
+<section class="stats" id="achievements" aria-label="Research achievements">
+<div class="stat"><b>$137,799+</b><span>All-time bounty rewards</span><small>ALL-TIME REPORTED TOTAL</small></div>
+<div class="stat"><b>$25,250</b><span>Largest individual bounty</span><small>REPORTED IN 2025</small></div>
+<div class="stat"><b>2020</b><span>Started security research</span><small>INDEPENDENT RESEARCH</small></div>
+<div class="stat"><b>Global</b><span>Research scope</span><small>INTERNATIONAL PLATFORMS</small></div>
+</section>
+<section class="content" id="about"><div class="about">
+<div><div class="eyebrow">01 / ABOUT</div><h2 class="section-title">Beyond finding vulnerabilities.</h2>
+<p class="muted">My approach to security research goes beyond identifying common vulnerability patterns. I focus on understanding how applications behave under unexpected conditions, how security boundaries can fail, and how interactions between components can introduce security weaknesses.</p>
+<p class="muted">Since beginning my journey in 2020, I have developed an independent research practice spanning web technologies, mobile applications, embedded browsers, JavaScript bridges, and browser security models. I also serve as a Brand Ambassador for Cyberbreaker ID.</p>
+<div class="philosophy"><small>BRAND AMBASSADOR · <a href="https://www.instagram.com/cyberbreaker_id/" target="_blank" rel="noopener" style="color:var(--soft)">@cyberbreaker_id</a></small><p>Dedicated to guiding the next generation of researchers.</p></div><div class="philosophy"><small>RESEARCH PHILOSOPHY</small><p>Understand the architecture. Challenge the assumptions. Validate the impact.</p></div></div>
+<div id="expertise"><div class="eyebrow">02 / EXPERTISE</div><h2 class="section-title">Research areas.</h2><div class="expertise" style="margin-top:25px">
+<article class="exp"><small>01 / CAPABILITY</small><h3>Web Application Security</h3><p>XSS, SSRF, injection flaws, client-side trust boundaries, and application logic.</p></article>
+<article class="exp"><small>02 / CAPABILITY</small><h3>Mobile Application Security</h3><p>iOS and Android testing, embedded browsers, application behavior, and platform integration.</p></article>
+<article class="exp"><small>03 / CAPABILITY</small><h3>WebView & Browser Security</h3><p>JavaScript bridges, origin isolation, iframe behavior, navigation, and UXSS research.</p></article>
+<article class="exp"><small>04 / CAPABILITY</small><h3>Vulnerability Research</h3><p>Attack-surface analysis, reverse engineering, exploitability assessment, and responsible disclosure.</p></article>
+</div></div></div></section>
+<section class="content" id="research"><div class="intro"><div class="eyebrow">03 / SELECTED RESEARCH</div><h2 class="section-title">Research & technical case studies.</h2><p class="muted">A selection of research themes and technical investigations. Add links to public technical writeups and vendor-approved disclosures as they become available.</p></div>
+<div class="research-grid">
+<article class="card"><div class="card-top"><span>MOBILE SECURITY</span><span>CASE 01</span></div><h3>Cross-Context Security in Mobile Applications</h3><p>Research into trust boundaries between embedded browser content and native application environments, including conditions that can expose privileged functionality.</p><div class="tags"><span class="tag">iOS</span><span class="tag">Android</span><span class="tag">WebView</span></div></article>
+<article class="card"><div class="card-top"><span>BROWSER SECURITY</span><span>CASE 02</span></div><h3>Origin Isolation & Browser Context Analysis</h3><p>Investigation of document origins, navigation behavior, embedded frames, and assumptions that protect one browsing context from another.</p><div class="tags"><span class="tag">Origin</span><span class="tag">Iframes</span><span class="tag">UXSS</span></div></article>
+<article class="card"><div class="card-top"><span>WEB APPLICATION SECURITY</span><span>CASE 03</span></div><h3>Client-Side Injection & XSS Research</h3><p>Analysis of content processing and rendering paths to understand how untrusted input can cross execution boundaries and affect application users.</p><div class="tags"><span class="tag">Stored XSS</span><span class="tag">DOM XSS</span><span class="tag">Impact</span></div></article>
+<article class="card"><div class="card-top"><span>ANDROID SECURITY</span><span>CASE 04</span></div><h3>JavaScript-to-Native Bridge Assessment</h3><p>Assessment of exposed JavaScript interfaces, native method authorization, caller validation, and security controls around WebView bridges.</p><div class="tags"><span class="tag">Android</span><span class="tag">JS Interface</span><span class="tag">Bridge</span></div></article>
+</div>
+<div class="disclosure"><strong style="color:var(--green)">DISCLOSURE STANDARD — </strong>Only publish technical details, affected vendor names, proof-of-concept material, and impact claims covered by an approved disclosure or explicit publication permission. Replace these research summaries with verified writeups when ready.</div>
+</section>
+<section class="content" id="recognition"><div class="recognition"><div><div class="eyebrow">04 / RECOGNITION</div><h2 class="section-title">Responsible research. Measurable contribution.</h2><p class="muted">I value responsible disclosure and collaboration with security teams. Selected public references and media coverage are listed below. Each reference should be interpreted according to what its original source actually establishes.</p></div><div class="recognition-grid"><div class="recognition-item">Public acknowledgements<small>ADD VERIFIED REFERENCES</small></div><div class="recognition-item">Bug bounty awards<small>ADD PROGRAM LINKS</small></div><div class="recognition-item">Technical publications<small>ADD WRITEUP URLS</small></div><div class="recognition-item">Community contributions<small>ADD PUBLIC PROOF</small></div></div></div><div class="tools" style="margin-top:18px"><a class="tool" href="https://www.forbes.com/sites/daveywinder/2024/09/18/new-google-chrome-129-security-alert-for-all-users-update-now/" target="_blank" rel="noopener">Forbes · Chrome 129 coverage ↗</a><a class="tool" href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-38208" target="_blank" rel="noopener">Microsoft MSRC · CVE-2024-38208 ↗</a><a class="tool" href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-23264" target="_blank" rel="noopener">Microsoft MSRC · CVE-2022-23264 ↗</a></div></section>
+<section class="content"><div class="eyebrow">05 / TOOLKIT</div><h2 class="section-title">Research environment.</h2><p class="muted" style="max-width:650px">Tools and environments used across security testing, browser analysis, and mobile application research.</p><div class="tools"><span class="tool">Burp Suite</span><span class="tool">OWASP ZAP</span><span class="tool">ADB</span><span class="tool">Chrome DevTools</span><span class="tool">GitHub</span><span class="tool">OAST</span><span class="tool">Browser Debugging</span><span class="tool">Mobile Testing</span></div></section>
+
+<section class="content" id="credentials"><div class="eyebrow">06 / CREDENTIALS & CVE RECORD</div><h2 class="section-title">Certifications & vulnerability disclosures.</h2>
+<p class="muted" style="max-width:720px">Professional certifications and CVE identifiers supplied for this portfolio.</p>
+<div class="research-grid" style="margin-top:28px">
+<article class="card"><div class="card-top"><span>CERTIFICATION</span><span>01</span></div><h3>CNSS</h3><p>Certified Network Security Specialist</p></article>
+<article class="card"><div class="card-top"><span>CERTIFICATION</span><span>02</span></div><h3>C3SA</h3><p>Certified Cyber Security Analyst</p></article></div>
+<div class="tools" style="margin-top:18px">
+<a class="tool" href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-38208" target="_blank" rel="noopener">CVE-2024-38208 ↗</a>
+<a class="tool" href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-23264" target="_blank" rel="noopener">CVE-2022-23264 ↗</a>
+<span class="tool">CVE-2024-8907</span><span class="tool">CVE-2022-23258</span><span class="tool">CVE-2021-29453</span><span class="tool">CVE-2021-32622</span></div></section>
+<section class="content" id="contact"><div class="contact"><div><div class="eyebrow">06 / CONTACT</div><h2 class="section-title">Let's make technology safer.</h2><p class="muted" style="max-width:570px">Open to meaningful conversations about security research, responsible disclosure, technical collaboration, and professional opportunities.</p><div class="contact-links"><a class="button" href="mailto:mrzheev@wearehackerone.com">CONTACT VIA EMAIL ↗</a><a class="button secondary" href="#research">VIEW RESEARCH</a></div>
+<div class="contact-links" style="margin-top:14px">
+<a class="tool" href="mailto:mrzheev@wearehackerone.com">HackerOne Email ↗</a><a class="tool" href="mailto:ghifari898@gmail.com">Personal Email ↗</a>
+<a class="tool" href="https://www.linkedin.com/in/mrzheev/" target="_blank" rel="noopener">LinkedIn ↗</a>
+<a class="tool" href="https://www.instagram.com/zaid_ghiffarii/" target="_blank" rel="noopener">Instagram ↗</a>
+<a class="tool" href="https://x.com/ghiffarizaid" target="_blank" rel="noopener">X ↗</a>
+<a class="tool" href="https://web.facebook.com/mrzheev/" target="_blank" rel="noopener">Facebook ↗</a>
+<a class="tool" href="https://discord.gg/BHgQYetk" target="_blank" rel="noopener">Discord ↗</a>
+<a class="tool" href="https://www.genxploit.com" target="_blank" rel="noopener">Genxploit ↗</a></div>
+</div><div class="muted" style="font:11px var(--mono);line-height:2.1">ZAID GHIFFARI<br>INDEPENDENT SECURITY RESEARCHER<br>INDONESIA · WORKING GLOBALLY</div></div></section>
+</main>
+<footer class="footer"><span>© <span id="year"></span> ZAID GHIFFARI · MR.ZHEEV · INDEPENDENT SECURITY RESEARCHER</span><span>BUILT WITH CURIOSITY & RESPONSIBLE DISCLOSURE</span></footer>
+</div>
+<script>
+const menu=document.getElementById('menu'), mobile=document.getElementById('mobile');
+menu.addEventListener('click',()=>{const open=mobile.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'×':'☰';});
+mobile.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{mobile.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='☰';}));
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
